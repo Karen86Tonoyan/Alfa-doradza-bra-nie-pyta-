@@ -1,5 +1,35 @@
 # Alfa doradza, brać nie pyta
 
+> **Materiały robocze: AI, automatyzacja i strategia**
+
+## O repozytorium
+
+Repozytorium zawiera jeden obszerny, polskojęzyczny tekst w formie raportu /
+e-booka. Nie ma w nim kodu aplikacji, pliku zależności ani instrukcji
+instalacji. Poniżej zachowano pełną treść źródłową jako materiał autorski.
+
+## Jak czytać
+
+- sklonuj repozytorium albo otwórz `README.md` na GitHubie;
+- traktuj nazwy produktów, modele biznesowe i dane rynkowe jako materiał
+  redakcyjny wymagający aktualizacji oraz niezależnej weryfikacji;
+- nie interpretuj porad jako porady prawnej, finansowej lub inwestycyjnej.
+
+## Status
+
+To publikacja robocza, a nie produkt programistyczny. Uzupełnienie projektu o
+datę wydania, źródła i wersjonowanie rozdziałów ułatwiłoby weryfikację
+aktualności twierdzeń.
+
+## Licencja
+
+Brak osobnego pliku licencji. Przed cytowaniem lub ponownym wykorzystaniem
+treści skontaktuj się z autorem.
+
+---
+
+# Alfa doradza, brać nie pyta
+
 Praktyczny przewodnik, jak wykorzystać AI do zarabiania, automatyzacji i budowy przewagi.# Alfa-doradza-bra-nie-pyta-
 Jak Obsługiwać AI – Przewaga, Zarabianie, Strategia: Kompletny Raport 2026
 Wstęp: Krajobraz Sztucznej Inteligencji w Styczniu 2026 roku – Koniec Ery Zachwytu, Początek Ery Użyteczności
